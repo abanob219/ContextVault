@@ -1,0 +1,87 @@
+{
+  "fixture": "synthetic duplicate-heavy five-topic benchmark",
+  "queries": 5,
+  "budget_per_query": 100,
+  "proposed": {
+    "unique_gold_documents": 13,
+    "total_gold_documents": 15,
+    "gold_recall": 0.866667,
+    "selected_chunks": 13,
+    "exact_duplicate_chunks": 0,
+    "budget_units_used": 310
+  },
+  "baseline": {
+    "unique_gold_documents": 5,
+    "total_gold_documents": 15,
+    "gold_recall": 0.333333,
+    "selected_chunks": 16,
+    "exact_duplicate_chunks": 11,
+    "budget_units_used": 421
+  },
+  "details": [
+    {
+      "query": "cooling",
+      "proposed_ids": [
+        "cooling_guide"
+      ],
+      "baseline_ids": [
+        "cooling_guide",
+        "cooling_guide",
+        "cooling_guide"
+      ]
+    },
+    {
+      "query": "battery",
+      "proposed_ids": [
+        "battery_guide",
+        "battery_policy",
+        "battery_procedure"
+      ],
+      "baseline_ids": [
+        "battery_guide",
+        "battery_guide",
+        "battery_guide"
+      ]
+    },
+    {
+      "query": "routing",
+      "proposed_ids": [
+        "routing_guide",
+        "routing_policy",
+        "routing_procedure"
+      ],
+      "baseline_ids": [
+        "routing_guide",
+        "routing_guide",
+        "routing_guide"
+      ]
+    },
+    {
+      "query": "irrigation",
+      "proposed_ids": [
+        "irrigation_guide",
+        "irrigation_policy",
+        "irrigation_procedure"
+      ],
+      "baseline_ids": [
+        "irrigation_guide",
+        "irrigation_guide",
+        "irrigation_guide"
+      ]
+    },
+    {
+      "query": "archive",
+      "proposed_ids": [
+        "archive_guide",
+        "archive_policy",
+        "archive_procedure"
+      ],
+      "baseline_ids": [
+        "archive_guide",
+        "archive_guide",
+        "archive_guide",
+        "archive_guide"
+      ]
+    }
+  ]
+}
