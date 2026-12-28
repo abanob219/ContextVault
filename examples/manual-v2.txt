@@ -1,0 +1,1 @@
+The reserve pump pressure should be 10 bars before starting. Verify the pressure sensor calibration and log the revised threshold.
